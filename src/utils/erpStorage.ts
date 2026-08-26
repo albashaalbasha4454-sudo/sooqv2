@@ -18,6 +18,7 @@ export const initialERPState: SooqAlketabERPState = {
     displayName: 'المدير العام (Admin)',
     lastLogin: new Date().toISOString(),
   },
+  customers: [],
   products: [
     {
       id: 'book-1',
@@ -522,6 +523,7 @@ export const loadERPState = (): SooqAlketabERPState => {
     return {
       ...initialERPState,
       ...parsed,
+      customers: parsed.customers || initialERPState.customers,
       products: normalizedProducts,
       sales: parsed.sales || initialERPState.sales,
       orders: parsed.orders || initialERPState.orders,

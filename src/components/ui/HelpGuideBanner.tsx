@@ -43,7 +43,7 @@ export const HelpGuideBanner: React.FC<HelpGuideBannerProps> = ({
   };
 
   return (
-    <div className="w-full mb-4 rounded-2xl bg-gradient-to-r from-amber-500/10 via-[var(--paper-2)] to-amber-500/5 border border-amber-500/25 p-3.5 sm:p-4 text-right transition-all">
+    <div className="w-full mb-4 rounded-2xl bg-gradient-to-r from-amber-500/10 via-[var(--paper-2)] to-amber-500/5 border border-amber-500/25 p-3.5 sm:p-4 text-right transition-all no-print">
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
           <div className="p-2 rounded-xl bg-amber-500/20 text-amber-800 dark:text-amber-300 shrink-0">

@@ -206,6 +206,56 @@ export const QuickPurchaseProductModal: React.FC<QuickPurchaseProductModalProps>
             </div>
           )}
 
+          {/* Quick Auto-Fill Sample Data Bar */}
+          <div className="flex items-center justify-between p-2.5 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-xs">
+            <div className="flex items-center gap-1.5 text-amber-800 dark:text-amber-300 font-bold">
+              <Sparkles className="w-4 h-4 text-amber-600" />
+              <span>تعبئة سريعة بالبيانات التجريبية (شراء وتوريد فوري):</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => {
+                  setProductType('book');
+                  setTitle('سلسلة روايات هاري بوتر (طبعة دار نهضة مصر)');
+                  setCategory('روايات وأدب');
+                  setAuthor('ج. ك. رولينغ');
+                  setPublisher('دار نهضة مصر');
+                  setEdition('2025');
+                  setIsbn('978-977-14-5501-2');
+                  setBarcode('9789771455012');
+                  setQuantity(50);
+                  setUnitCostPrice(7.0);
+                  setSuggestedSellingPrice(14.0);
+                  setMinStockAlert(5);
+                }}
+                className="px-2.5 py-1 rounded-xl bg-amber-500 text-white font-bold hover:bg-amber-600 transition-colors shadow-2xs"
+              >
+                شراء كتب فورية
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setProductType('accessory');
+                  setTitle('سماعة بلوتوث Baseus Bowie H1 Pro');
+                  setCategory('سماعات وصوتيات');
+                  setBrand('Baseus');
+                  setModelNumber('Bowie H1 Pro');
+                  setWarrantyMonths(12);
+                  setCompatibility('Bluetooth 5.3 / ANC 48dB');
+                  setBarcode('202699318451');
+                  setQuantity(20);
+                  setUnitCostPrice(18.0);
+                  setSuggestedSellingPrice(29.0);
+                  setMinStockAlert(3);
+                }}
+                className="px-2.5 py-1 rounded-xl bg-sky-600 text-white font-bold hover:bg-sky-700 transition-colors shadow-2xs"
+              >
+                شراء إكسسوارات
+              </button>
+            </div>
+          </div>
+
           {/* 1. اختيار نوع وفئة المنتج */}
           <div className="p-3.5 rounded-2xl bg-[var(--paper-2)] border border-[var(--paper-border)] space-y-3">
             <label className="text-xs font-black text-[var(--ink)] block">نوع الصنف المراد شراؤه:</label>

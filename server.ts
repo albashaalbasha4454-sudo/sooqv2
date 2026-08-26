@@ -369,7 +369,7 @@ Evaluate and provide structured JSON response matching the required schema:
       if (ai) {
         try {
           const response = await ai.models.generateContent({
-            model: 'gemini-3.1-flash-image',
+            model: 'gemini-3.1-flash-image-preview',
             contents: {
               parts: [{ text: prompt.trim() }],
             },
@@ -447,7 +447,7 @@ Evaluate and provide structured JSON response matching the required schema:
       if (ai) {
         try {
           const response = await ai.models.generateContent({
-            model: 'gemini-3.1-flash-image',
+            model: 'gemini-3.1-flash-image-preview',
             contents: {
               parts: [
                 {

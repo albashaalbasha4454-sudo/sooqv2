@@ -174,3 +174,30 @@
 .stat-card:hover {
   transform: translateY(-2px);
 }
+
+.print-only { display: none; }
+
+/* Print Styles */
+@media print {
+  .no-print, button, nav, header {
+    display: none !important;
+  }
+  
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+
+  .invoice-card {
+    page-break-after: always;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+}

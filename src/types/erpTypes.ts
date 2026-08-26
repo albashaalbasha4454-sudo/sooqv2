@@ -105,11 +105,26 @@ export interface ERPShippingOrder {
 
 export type ReservationStatus = 'active' | 'completed' | 'cancelled' | 'expired';
 
+export interface ERPCustomer {
+  id: string;
+  name: string;
+  phone: string;
+  address?: string;
+  city?: string;
+  defaultShippingFee?: number;
+  totalOrders: number;
+  totalSpent: number;
+  createdAt: string;
+}
+
 export interface ERPReservation {
   id: string;
   reservationNumber: string; // RES-2026-001
   customerName: string;
   customerPhone: string;
+  customerAddress?: string;
+  city?: string;
+  deliveryFee?: number;
   items: {
     productId: string;
     productTitle: string;
@@ -284,6 +299,7 @@ export interface ERPReturnRequest {
 
 export interface SooqAlketabERPState {
   currentUser: ERPUser;
+  customers: ERPCustomer[];
   products: ERPProduct[];
   sales: ERPSaleTransaction[];
   orders: ERPShippingOrder[];
