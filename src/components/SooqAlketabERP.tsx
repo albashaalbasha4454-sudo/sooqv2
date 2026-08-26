@@ -14,7 +14,6 @@ import {
   Truck,
   BookmarkCheck,
   FileQuestion,
-  FileSpreadsheet,
   Users,
   Settings,
   Shield,
@@ -764,6 +763,7 @@ export const SooqAlketabERP: React.FC = () => {
         stockQuantity: item.quantity,
         minStockAlert: 2,
         createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
       });
       return {
         productId,
