@@ -2,6 +2,8 @@
  * Core Type Definitions
  */
 
+export * from './types/index';
+
 export interface User {
   id: string;
   name: string;
